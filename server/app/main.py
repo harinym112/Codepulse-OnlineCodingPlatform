@@ -31,5 +31,5 @@ app.include_router(
 @app.get("/")
 async def home():
     return {
-        "message": "CodePulse Backend Running"
+        "message": "CodePulse Running Successfully"
     }
