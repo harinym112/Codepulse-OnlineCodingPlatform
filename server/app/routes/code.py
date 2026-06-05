@@ -14,7 +14,6 @@ class CodeRequest(BaseModel):
     language: str
     input: str = ""
 
-
 @router.post("/run")
 def run_code(data: CodeRequest):
 
